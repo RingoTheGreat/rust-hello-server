@@ -1,0 +1,1 @@
+# Rust Hello Webserver\n\nMinimal Axum/Tokio HTTP server built by Ringo/OpenClaw (2026-02-16).\n\n## Run\n```bash\ncd hello-server\ntarget/release/hello-server\n```\n\nVisit http://localhost:3000 → **Hello Ringo! 🐾**\n\n## Cargo.toml deps\n- axum 0.8\n- tokio full\n\n## GitHub\nhttps://github.com/ringothegreat/rust-hello-server
